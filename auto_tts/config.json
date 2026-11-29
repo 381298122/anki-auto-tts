@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "rate": 0,
+  "voice": "",
+  "read_question": true,
+  "read_answer": true,
+  "button_label": "朗读本页"
+}
