@@ -4,6 +4,10 @@
 
 Auto-read the question when a new card appears, and the answer when it is revealed. Toggle auto-read on/off, or read the current side manually.
 
+## 展示 / Screenshot
+
+![Auto TTS 复习界面展示](showcase.png)
+
 ## 功能 / Features
 
 - 新题出现 → 自动朗读题干（可关）
