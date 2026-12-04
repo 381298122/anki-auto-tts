@@ -43,3 +43,4 @@ Windows only. AnkiDroid does not support desktop add-ons; for Android use the `{
 
 - 只识别「正面/Front/Question/问题/题目」和「背面/Back/Answer/答案/解答」这类常见字段名；其他字段取第一个/其余字段作为题干/答案。
 - 朗读时若系统没有中文语音，将使用系统默认语音（可能念不出中文）。可在 Windows 设置中安装中文语音包，或在配置里指定 `voice`。
+- 只有windows上面可以用，移动端不可用。
