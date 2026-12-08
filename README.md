@@ -1,6 +1,6 @@
 # Auto TTS for Anki
 
-切到新卡片自动朗读题目，显示答案后自动朗读答案；可一键开关自动朗读，也可单独朗读当前页。
+切到新卡片自动朗读题目，显示答案后再自动朗读答案；可一键开关自动朗读，也可单独朗读当前页。目前仅限在Windows10系统上使用，未进行其他设备的测试。
 
 Auto-read the question when a new card appears, and the answer when it is revealed. Toggle auto-read on/off, or read the current side manually.
 
